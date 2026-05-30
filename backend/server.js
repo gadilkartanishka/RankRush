@@ -17,7 +17,7 @@ app.use(express.urlencoded({ extended: true }));
 app.get("/", (req, res) => {
   res.send("RankRush API is running");
 });
-
+app.use("/api/auth", require("./routes/auth"));
 mongoose
   .connect(process.env.MONGO_URL)
   .then(() => {
