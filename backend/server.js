@@ -18,6 +18,8 @@ app.get("/", (req, res) => {
   res.send("RankRush API is running");
 });
 app.use("/api/auth", require("./routes/auth"));
+app.use("/api/quizzes", require("./routes/quizzes"));
+app.use("/api/admin", require("./routes/admin"));
 mongoose
   .connect(process.env.MONGO_URL)
   .then(() => {
