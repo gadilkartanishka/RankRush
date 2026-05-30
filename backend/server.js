@@ -20,6 +20,7 @@ app.get("/", (req, res) => {
 app.use("/api/auth", require("./routes/auth"));
 app.use("/api/quizzes", require("./routes/quizzes"));
 app.use("/api/admin", require("./routes/admin"));
+app.use("/api/results", require("./routes/results"));
 mongoose
   .connect(process.env.MONGO_URL)
   .then(() => {
